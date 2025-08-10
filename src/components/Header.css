@@ -1,0 +1,26 @@
+.header {
+  background-color: light-dark(#ffffff, #343a40);
+  border-bottom: 2px solid light-dark(#e9ecef, #495057);
+  padding: 2rem 0;
+  box-shadow: 0 2px 4px light-dark(rgba(0, 0, 0, 0.05), rgba(255, 255, 255, 0.05));
+}
+
+.header-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  text-align: center;
+}
+
+.header-title {
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+  color: light-dark(#212529, #ffffff);
+  font-weight: 700;
+}
+
+.header-subtitle {
+  font-size: 1.1rem;
+  color: light-dark(#6c757d, #adb5bd);
+  margin: 0;
+} 

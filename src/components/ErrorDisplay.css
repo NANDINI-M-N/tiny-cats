@@ -1,0 +1,50 @@
+.error-display {
+  margin-bottom: 1rem;
+  animation: slideIn 0.3s ease-out;
+}
+
+.error-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 20px;
+  background-color: light-dark(#ffe7e7, #660b0b);
+  border-radius: 6px;
+  border-left: 4px solid light-dark(#d61c1c, #ff6666);
+}
+
+.error-message {
+  font-weight: bold;
+  color: light-dark(#721c24, #ffcccc);
+}
+
+.error-close {
+  background: none;
+  border: none;
+  font-size: 1.5rem;
+  cursor: pointer;
+  color: light-dark(#721c24, #ffcccc);
+  padding: 0;
+  width: 24px;
+  height: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  transition: background-color 0.2s ease;
+}
+
+.error-close:hover {
+  background-color: light-dark(rgba(114, 28, 36, 0.1), rgba(255, 204, 204, 0.1));
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+} 

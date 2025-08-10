@@ -1,0 +1,111 @@
+.api-key-setup {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 400px;
+  padding: 2rem;
+}
+
+.api-key-content {
+  max-width: 600px;
+  background-color: light-dark(#ffffff, #343a40);
+  border-radius: 12px;
+  padding: 2rem;
+  border: 2px solid light-dark(#e9ecef, #495057);
+  box-shadow: 0 4px 12px light-dark(rgba(0, 0, 0, 0.1), rgba(255, 255, 255, 0.1));
+}
+
+.api-key-content h2 {
+  margin-bottom: 1rem;
+  color: light-dark(#212529, #ffffff);
+  text-align: center;
+}
+
+.api-key-content p {
+  margin-bottom: 1.5rem;
+  color: light-dark(#6c757d, #adb5bd);
+  text-align: center;
+}
+
+.steps {
+  margin-bottom: 1.5rem;
+}
+
+.step {
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: 1.5rem;
+  gap: 1rem;
+}
+
+.step-number {
+  background-color: light-dark(#007bff, #0d6efd);
+  color: white;
+  width: 2rem;
+  height: 2rem;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  flex-shrink: 0;
+  margin-top: 0.1rem;
+}
+
+.step-content {
+  flex: 1;
+}
+
+.step-content strong {
+  color: light-dark(#212529, #ffffff);
+}
+
+.api-link {
+  display: inline-block;
+  background-color: light-dark(#28a745, #198754);
+  color: white;
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  text-decoration: none;
+  margin-top: 0.5rem;
+  transition: background-color 0.2s ease;
+}
+
+.api-link:hover {
+  background-color: light-dark(#218838, #157347);
+  text-decoration: none;
+  color: white;
+}
+
+.code-example {
+  background-color: light-dark(#f8f9fa, #2d3439);
+  border: 1px solid light-dark(#e9ecef, #495057);
+  border-radius: 4px;
+  padding: 0.5rem;
+  margin-top: 0.5rem;
+  font-family: 'Space Mono', monospace;
+  font-size: 0.9rem;
+  color: light-dark(#495057, #adb5bd);
+}
+
+.step-content code {
+  background-color: light-dark(#f8f9fa, #2d3439);
+  padding: 0.2rem 0.4rem;
+  border-radius: 3px;
+  font-family: 'Space Mono', monospace;
+  font-size: 0.9rem;
+  color: light-dark(#e83e8c, #ff79c6);
+}
+
+.note {
+  background-color: light-dark(#d1ecf1, #155160);
+  border: 1px solid light-dark(#bee5eb, #0a3c44);
+  border-radius: 6px;
+  padding: 1rem;
+  color: light-dark(#0c5460, #b3e5fc);
+  text-align: center;
+}
+
+.note strong {
+  color: light-dark(#0c5460, #e1f5fe);
+} 

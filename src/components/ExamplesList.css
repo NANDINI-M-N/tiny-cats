@@ -1,0 +1,31 @@
+.examples-section {
+  margin-bottom: 1rem;
+}
+
+.examples-title {
+  margin-bottom: 1rem;
+  font-weight: 600;
+  color: light-dark(#495057, #dee2e6);
+}
+
+.examples-list {
+  list-style: none;
+  padding: 0;
+  cursor: pointer;
+}
+
+.example-item {
+  margin-bottom: 10px;
+  padding: 15px 20px;
+  border: 1px solid light-dark(#dee2e6, #495057);
+  border-radius: 6px;
+  background-color: light-dark(#ffffff, #343a40);
+  transition: background-color 0.2s ease-in-out, border-color 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+  cursor: pointer;
+}
+
+.example-item:hover {
+  background-color: light-dark(#e9ecef, #495057);
+  border-color: light-dark(#adb5bd, #adb5bd);
+  box-shadow: 0 2px 4px light-dark(rgba(0, 0, 0, 0.05), rgba(255, 255, 255, 0.05));
+} 
